@@ -4,11 +4,11 @@ export function Hero() {
   return (
     <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80"
-        alt="Wood-fired oven and open kitchen at Poca Pizzeria"
+        src="/images/hurgelt.jpeg"
+        alt="Poca Pizzeria fast delivery scooter outside the restaurant"
         fill
         priority
-        className="object-cover"
+        className="object-cover object-center"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/60" />
@@ -21,26 +21,16 @@ export function Hero() {
             Perfection
           </h1>
 
-          <div className="absolute -right-4 top-1/2 z-20 hidden w-44 -translate-y-1/2 rotate-6 border-4 border-white shadow-2xl sm:block md:-right-16 md:w-56 lg:w-64">
-            <div className="relative aspect-square overflow-hidden">
-              <Image
-                src="https://images.unsplash.com/photo-1574071318508-1c0b878ca111?w=600&q=80"
-                alt="Fresh sourdough pizza"
-                fill
-                className="object-cover"
-                sizes="256px"
-              />
-            </div>
-          </div>
+         
         </div>
 
         <div className="relative z-10 mx-auto mb-10 block w-44 rotate-3 border-4 border-white shadow-2xl sm:hidden">
           <div className="relative aspect-square overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1574071318508-1c0b878ca111?w=600&q=80"
-              alt="Fresh sourdough pizza"
+              src="/images/pizza-flatlay.png"
+              alt="Fresh sourdough pepperoni pizza"
               fill
-              className="object-cover"
+              className="object-cover object-[center_35%]"
               sizes="176px"
             />
           </div>

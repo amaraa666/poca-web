@@ -6,8 +6,8 @@ const legalLinks = [
 ];
 
 const socialLinks = [
-  { label: "Instagram", href: "https://instagram.com" },
-  { label: "Contact", href: "#visit" },
+  { label: "Instagram", href: "https://www.instagram.com/pocapizzeria/" },
+  { label: "Contact: 7777-1088", href: "#visit" },
 ];
 
 export function Footer() {
@@ -19,7 +19,7 @@ export function Footer() {
             <Logo className="mb-4" />
             <p className="text-sm leading-relaxed text-white/60">
               Urban sourdough craft. Every pie hand-stretched, every fire
-              tended with intention.
+              tended with intention. /Uria/
             </p>
           </div>
 
@@ -62,7 +62,7 @@ export function Footer() {
         </div>
 
         <p className="mt-14 border-t border-white/10 pt-8 text-center text-xs text-white/40">
-          © 2024 Poca Pizzeria. Urban Sourdough Craft.
+          © {new Date().getFullYear()} Poca Pizzeria. Urban Sourdough Craft.
         </p>
       </div>
     </footer>

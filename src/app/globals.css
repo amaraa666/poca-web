@@ -7,6 +7,7 @@
   --poca-cream: #f4f1eb;
   --poca-yellow: #f4c430;
   --poca-lab-bg: #e8ecef;
+  --poca-green: #5a7a5e;
   --background: #ffffff;
   --foreground: #1c2333;
 }
@@ -20,6 +21,7 @@
   --color-poca-cream: var(--poca-cream);
   --color-poca-yellow: var(--poca-yellow);
   --color-poca-lab-bg: var(--poca-lab-bg);
+  --color-poca-green: var(--poca-green);
   --font-sans: var(--font-montserrat);
   --font-serif: var(--font-playfair);
 }
@@ -32,4 +34,33 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-montserrat), system-ui, sans-serif;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.35s ease-out;
+}
+
+@keyframes bounce-hint {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-bounce-hint {
+  animation: bounce-hint 1.4s ease-in-out infinite;
 }

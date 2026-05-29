@@ -77,7 +77,7 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="#menu"
+                href="#visit"
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-block rounded-full bg-poca-red px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-white"
               >
